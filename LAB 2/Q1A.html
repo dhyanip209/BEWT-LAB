@@ -1,0 +1,22 @@
+// Demonstrate the difference between var, let and const in JavaScript with simple
+examples.
+<script>
+    //var:
+    console.log("for var:-");
+    var x=10;
+    var x=20;//redeclare allowed
+x=30;//reassign allowed
+    console.log(x);//30
+    console.log("for let:-");
+    //let
+    let y=10;
+   // let y=20;//redeclare not allowed
+   y=30;//reassign allowed
+    console.log(y);//30
+    console.log("for const:-");
+    //const
+    const z=10;
+   // const z=20;//redeclare not allowed
+  //  z=30;//reassign not allowed
+    console.log(z);//10
+</script>
